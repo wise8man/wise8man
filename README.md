@@ -1,16 +1,28 @@
-## Hi there 👋
+## 
+<h1>Hi, I'm Elias! </h1>
 
-<!--
-**wise8man/wise8man** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>👨‍💻 AWS Cloud Projects:</h2>
 
-Here are some ideas to get you started:
+- <b>built a secure, public-facing web server inside a custom, isolated network</b>
+  
+<h2> Crtifications</h2>
+<b>Secert Government Clearance</b>
+<b>SEC+</b>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>📺 YouTube Videos</h2>
+
+- (video on the way!)
+
+
+<h2> :) Connect with me:</h2>
+<b>XXX-XXX-XXXX</b>
+
+
+
+[twitter]: 
+[youtube]:
+[instagram]:
+[linkedin]:
+
+
+
