@@ -5,7 +5,7 @@
 
 - <b>built a secure, public-facing web server inside a custom, isolated network</b>
   
-<h2> Certifications</h2>
+<h2> Certifications:</h2>
 <b>Secert Government Clearance</b>
 <b>SEC+</b>
 
